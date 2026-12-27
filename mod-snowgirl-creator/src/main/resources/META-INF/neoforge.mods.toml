@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="snowgirl_creator"
+logoFile="snowgirl_creator.png"
+version="1.0.0"
+displayName="雪羽工作室 Snowgirl Creator"
+[[mixins]]
+config="snowgirl_creator.mixins.json"
+[[dependencies.snowgirl_creator]]
+modId="snowgirl_engine"
+type="required"
+versionRange="[1.0.0,)"
+ordering="AFTER"
+side="CLIENT"

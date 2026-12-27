@@ -1,0 +1,23 @@
+plugins { id 'java-library'; id 'net.neoforged.moddev' version '2.0.91' }
+version='1.0.0'
+group='com.thedims.snowgirl.creator'
+java.toolchain.languageVersion=JavaLanguageVersion.of(21)
+neoForge { version='21.1.176' }
+tasks.withType(JavaCompile).configureEach { options.encoding='UTF-8' }
+sourceSets.test.compileClasspath += sourceSets.main.compileClasspath
+tasks.register('timelineTest', JavaExec) {
+ dependsOn testClasses
+ classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
+ mainClass = 'com.thedims.snowgirl.creator.TimelineCheck'
+}
+check.dependsOn 'timelineTest'
+tasks.register('movieTest', JavaExec) {
+ dependsOn testClasses
+ classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
+ mainClass = 'com.thedims.snowgirl.creator.MovieExportCheck'
+}
+dependencies {
+ compileOnly files('../mod-snowgirl-engine/build/libs/snowgirl_engine-1.0.0.jar')
+ compileOnly files('../versions/2-1/mods/jei-1.21.1-neoforge-19.70.0.464.jar')
+ compileOnly files('../versions/2-1/mods/creativewell-0.1.3.jar')
+}

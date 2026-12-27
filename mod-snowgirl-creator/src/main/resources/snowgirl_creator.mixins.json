@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.thedims.snowgirl.creator.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "StudioWorldListMixin",
+    "StageChunkMixin",
+    "StageDirtyMixin",
+    "StagePreviewMixin",
+    "StageProjectionMixin",
+    "StageInventoryMixin",
+    "MaskRegionMixin",
+    "MaskSodiumMixin",
+    "MaskBlockEntityMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

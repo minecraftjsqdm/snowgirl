@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="snowgirl_engine"
+logoFile="snowgirl_engine.png"
+version="1.0.0"
+displayName="雪羽引擎 Snowgirl Engine"
